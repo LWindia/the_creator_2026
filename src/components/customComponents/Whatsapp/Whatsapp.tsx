@@ -5,9 +5,9 @@ import { FaWhatsapp } from "react-icons/fa";
 
 const WhatsAppBot = () => {
   const [isOpen, setIsOpen] = useState(false);
+  const [imageError, setImageError] = useState(false);
   const phoneNumber = "9829105960"; // Replace with your desired phone number
-  const photoURL =
-    "https://media.licdn.com/dms/image/v2/C4E0BAQER-Sage-ex_A/company-logo_200_200/company-logo_200_200/0/1639050566015/linuxworld_informatics_pvt_ltd_logo?e=1740009600&v=beta&t=W2qpnHkepg2P04Ynh-QMXIg-Alwj7HRyvLWTPnxbnHM"; // Replace with your desired photo URL
+  const photoURL = "/assets/logo2.webp"; // Local fallback for reliable loading
 
   // Toggle visibility of the chat window
   const toggleChat = () => {
@@ -35,12 +35,13 @@ const WhatsAppBot = () => {
             </button>
           </div>
           {/* Optional Photo */}
-          {photoURL && (
+          {photoURL && !imageError && (
             <div className="flex justify-center mb-4">
               <img
                 src={photoURL}
                 alt="Contact"
                 className="w-20 h-20 sm:w-24 sm:h-24 rounded-full object-cover shadow-lg"
+                onError={() => setImageError(true)}
               />
             </div>
           )}
