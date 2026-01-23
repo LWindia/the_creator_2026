@@ -204,3 +204,6 @@ The script appends one row per submission:
 - `/api/contact` validates input and forwards to `GOOGLE_SCRIPT_URL_QUERY` with `SPREADSHEET_ID_QUERY`.
 - The Apps Script appends one row per submission to the given sheet; **Source** and **Course** distinguish Brochure vs Lets Talk.
 
+
+
+

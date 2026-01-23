@@ -16,16 +16,17 @@ export function TopLeaders() {
       >
 
         
-        <h2 className="text-white text-3xl md:text-6xl  text-center py-2 ">
-        {/* <Quote className="text-[#ff0000] inline w-16 h-16 md:w-16 md:h-16 mb-24  rotate-180 opacity-80 mb-0" /> */}
-          Top Industry Leaders Recommended
-
-        </h2>
-        <p className="text-white p-0 text-sm md:text-2xl max-w-xl mt-0 text-center font-khand">
-        <Quote className={`inline mb-6 md:space-y-[1px] rotate-180 text-[#ff0000] ${poppins.className}`} />
-        Every Engineer should alteast once, be part of LinuxWorld&apos;s Summer Internship Program. 
-        <Quote className='inline mt-2 text-[#ff0000]'/>
-        </p>
+        <div className="bg-black/70 backdrop-blur-sm rounded-xl px-4 py-3 md:px-8 md:py-4 shadow-lg">
+          <h2 className="text-white text-3xl md:text-6xl text-center py-2 font-semibold drop-shadow-[0_2px_6px_rgba(0,0,0,0.8)]">
+          {/* <Quote className="text-[#ff0000] inline w-16 h-16 md:w-16 md:h-16 mb-24  rotate-180 opacity-80 mb-0" /> */}
+            Top Industry Leaders Recommended
+          </h2>
+          <p className="text-white p-0 text-sm md:text-2xl max-w-xl mt-0 text-center font-khand drop-shadow-[0_2px_6px_rgba(0,0,0,0.8)]">
+          <Quote className={`inline mb-6 md:space-y-[1px] rotate-180 text-[#ff0000] ${poppins.className}`} />
+          Every Engineer should alteast once, be part of LinuxWorld&apos;s Summer Internship Program. 
+          <Quote className='inline mt-2 text-[#ff0000]'/>
+          </p>
+        </div>
         <div className="flex flex-col sm:flex-row items-center gap-4 mt-6">
           {/* <button className="px-4 py-4 bg-[#ff0000] mb-4 hover:bg-red-700 transition duration-200 rounded-lg text-white shadow-[0px_2px_0px_0px_#FFFFFF40_inset]">
             Apply Now
