@@ -1,38 +1,74 @@
 "use client"
+import dynamic from "next/dynamic";
 // import Image from "next/image";
 // import {Demo} from "../components/customComponents/Hero/IndiaMap"
-import Hero from "@/components/customComponents/Hero/Hero";
 import TechStack from "@/components/customComponents/Technology/Technology";
-import {TopLeaders} from "@/components/customComponents/TopLeaders/TopLeaders";
-import {LeftRightAlumniCarousel} from "@/components/customComponents/CompaniesCarousel/CompaniesCarousel"; import Projets from "@/components/customComponents/Projects/Project";
-import VideoTestimonials from "@/components/customComponents/Testimonials/VideoTestimonials";
-
-
-
-import FeatureGrid from "@/components/customComponents/Tedx/Feature"
-import MediaSection from "@/components/customComponents/Media/Media";
-import Mentor from "@/components/customComponents/Mentor/Mentor";
-
-import Gallery from "@/components/customComponents/Gallery/Gallery"
-import Blogs from "@/components/customComponents/Blogs/Blogs"
-import ImageTestimonials from "@/components/customComponents/Testimonials/TestimonialsImage";
-import Query from "@/components/customComponents/Query/Query";
-// import OutComeGallary from "@/components/customComponents/OutCome/OutComeGallary";
-// import JazbaaStartupPlatform from "@/components/customComponents/OutCome/JazbaaStartp/JazbaaStartup";
-
-import Community from "@/components/customComponents/Community/Community";
-import { MentorScroll } from "@/components/customComponents/Mentor/mentorScroll";
-import Map from "@/components/customComponents/Map/Map";
-import { JazbaaTimeLine } from "@/components/customComponents/JazbaaTimeLine/JazbaaTimeLine";
-
-import Footer3 from "@/components/Footer3";
-
 import Hero2 from "@/components/customComponents/Hero/Hero2";
-import Timeline from "@/components/customComponents/TimeLine/TimeLine";
-// import InvestorCarousel from "@/components/customComponents/InverterVideo/Carousel ";
-import SupportContact from "@/components/customComponents/Support/Support";
-// import MobileGallery from "@/components/customComponents/Gallery/MobileGallery";
-import BentoGallery from "@/components/customComponents/Gallery/Gallery";
+
+const Mentor = dynamic(() => import("@/components/customComponents/Mentor/Mentor"), {
+  ssr: false,
+  loading: () => <div className="min-h-[120px]" />,
+});
+const MentorScroll = dynamic(
+  () => import("@/components/customComponents/Mentor/mentorScroll").then((mod) => mod.MentorScroll),
+  { ssr: false, loading: () => <div className="min-h-[120px]" /> }
+);
+const Community = dynamic(() => import("@/components/customComponents/Community/Community"), {
+  ssr: false,
+  loading: () => <div className="min-h-[120px]" />,
+});
+const TopLeaders = dynamic(
+  () => import("@/components/customComponents/TopLeaders/TopLeaders").then((mod) => mod.TopLeaders),
+  { ssr: false, loading: () => <div className="min-h-[120px]" /> }
+);
+const Projets = dynamic(() => import("@/components/customComponents/Projects/Project"), {
+  ssr: false,
+  loading: () => <div className="min-h-[120px]" />,
+});
+const Map = dynamic(() => import("@/components/customComponents/Map/Map"), {
+  ssr: false,
+  loading: () => <div className="min-h-[120px]" />,
+});
+const BentoGallery = dynamic(() => import("@/components/customComponents/Gallery/Gallery"), {
+  ssr: false,
+  loading: () => <div className="min-h-[120px]" />,
+});
+const Timeline = dynamic(() => import("@/components/customComponents/TimeLine/TimeLine"), {
+  ssr: false,
+  loading: () => <div className="min-h-[120px]" />,
+});
+const JazbaaTimeLine = dynamic(
+  () => import("@/components/customComponents/JazbaaTimeLine/JazbaaTimeLine").then((mod) => mod.JazbaaTimeLine),
+  { ssr: false, loading: () => <div className="min-h-[120px]" /> }
+);
+const LeftRightAlumniCarousel = dynamic(
+  () => import("@/components/customComponents/CompaniesCarousel/CompaniesCarousel").then((mod) => mod.LeftRightAlumniCarousel),
+  { ssr: false, loading: () => <div className="min-h-[120px]" /> }
+);
+const VideoTestimonials = dynamic(
+  () => import("@/components/customComponents/Testimonials/VideoTestimonials"),
+  { ssr: false, loading: () => <div className="min-h-[120px]" /> }
+);
+const ImageTestimonials = dynamic(
+  () => import("@/components/customComponents/Testimonials/TestimonialsImage"),
+  { ssr: false, loading: () => <div className="min-h-[120px]" /> }
+);
+const FeatureGrid = dynamic(() => import("@/components/customComponents/Tedx/Feature"), {
+  ssr: false,
+  loading: () => <div className="min-h-[120px]" />,
+});
+const Query = dynamic(() => import("@/components/customComponents/Query/Query"), {
+  ssr: false,
+  loading: () => <div className="min-h-[120px]" />,
+});
+const MediaSection = dynamic(() => import("@/components/customComponents/Media/Media"), {
+  ssr: false,
+  loading: () => <div className="min-h-[120px]" />,
+});
+const SupportContact = dynamic(() => import("@/components/customComponents/Support/Support"), {
+  ssr: false,
+  loading: () => <div className="min-h-[120px]" />,
+});
 // import Timeline from "@/components/customComponents/levels/LearningPath/TimeLine";
 export default function Home() {
   return (
