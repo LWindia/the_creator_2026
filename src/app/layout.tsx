@@ -27,8 +27,8 @@ const khandFont = localFont(
 
 // https://www.thecreator.one/
 export const metadata: Metadata = {
-  title: "The Creator",
-  description: "Summer Internship Industrial Training Program 2026 | Exclusively for Engineering Students",
+  title: "Summer Internship 2026– The Creator | Industrial Training Program",
+  description: "Join The Creator 2026 Summer Internship & Industrial Training Program for engineering students. Gain hands-on experience in trending technologies, work on real projects, and connect with industry mentors.",
   icons: {
     icon: '/assets/logo2.webp',
     shortcut: '/assets/logo2.webp',
@@ -46,12 +46,14 @@ export default function RootLayout({
       <head>
        {/* Google Analytics Script */}
        <Script src="https://www.googletagmanager.com/gtag/js?id=AW-1011251689" strategy="afterInteractive" />
+       <Script src="https://www.googletagmanager.com/gtag/js?id=G-2GGKCMT91V" strategy="afterInteractive" />
         <Script id="google-analytics" strategy="afterInteractive">
           {`
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
             gtag('js', new Date());
             gtag('config', 'AW-1011251689');
+            gtag('config', 'G-2GGKCMT91V');
           `}
         </Script>
         </head>
