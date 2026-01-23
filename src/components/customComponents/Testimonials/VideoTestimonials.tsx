@@ -1,5 +1,6 @@
 "use client";
 import { Card } from "@/components/ui/card";
+import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
 import { Play, ChevronLeft, ChevronRight } from "lucide-react";
 import { useEffect, useState } from "react";
 import { Poppins } from 'next/font/google';
@@ -19,6 +20,7 @@ export default function VideoTestimonials() {
   const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isMobile, setIsMobile] = useState(false);
+  const [activeVideoUrl, setActiveVideoUrl] = useState<string | null>(null);
 
   useEffect(() => {
     setHoveredIndex(0);
@@ -85,7 +87,7 @@ export default function VideoTestimonials() {
       }`}
       onMouseEnter={() => !isMobile && setHoveredIndex(index)}
       onMouseLeave={() => !isMobile && setHoveredIndex(0)}
-      onClick={() => window.open(video.videoUrl, "_blank")}
+      onClick={() => setActiveVideoUrl(video.videoUrl)}
     >
       <img
         src={video.thumbnail}
@@ -168,6 +170,23 @@ export default function VideoTestimonials() {
           ))}
         </div>
       )}
+
+      <Dialog open={!!activeVideoUrl} onOpenChange={(open) => !open && setActiveVideoUrl(null)}>
+        <DialogContent className="sm:max-w-4xl bg-black border border-gray-800">
+          <DialogTitle className="sr-only">Video testimonial</DialogTitle>
+          <div className="aspect-video w-full">
+            {activeVideoUrl && (
+              <iframe
+                src={activeVideoUrl.replace("youtu.be/", "www.youtube.com/embed/").replace("watch?v=", "embed/")}
+                title="Video testimonial"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowFullScreen
+                className="w-full h-full rounded-lg"
+              />
+            )}
+          </div>
+        </DialogContent>
+      </Dialog>
     </div>
   );
 }
