@@ -59,7 +59,7 @@ export const landingPageTestimonialPosts = [
     
         
         "/assets/Jazbaa/JAZBAA 19.jpg",
-        "/assets/Jazbaa/DSC_3450.jpg",
+        "/assets/Jazbaa/DSC_3450.JPG",
         
         
    

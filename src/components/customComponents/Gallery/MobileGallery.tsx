@@ -9,13 +9,15 @@ import "swiper/css";
 import "swiper/css/autoplay";
 
 const MobileGallery = () => {
+  const slides = [bentoItems1, bentoItems2, bentoItems3];
+  const shouldLoop = slides.length >= 4;
   const swiperConfig = {
     modules: [Autoplay],
     autoplay: {
       delay: 2000,
       disableOnInteraction: false,
     },
-    loop: true,
+    loop: shouldLoop,
     spaceBetween: 30,
   };
 
@@ -24,21 +26,11 @@ const MobileGallery = () => {
       {/* First Gallery */}
       <div className="mb-0">
         <Swiper {...swiperConfig}>
-
-            <SwiperSlide>
-              <MobileGalleryFrame bentoItems={bentoItems1} />
-             
+          {slides.map((items, index) => (
+            <SwiperSlide key={index}>
+              <MobileGalleryFrame bentoItems={items} />
             </SwiperSlide>
-        
-            <SwiperSlide>
-
-              <MobileGalleryFrame bentoItems={bentoItems2} />
-            </SwiperSlide>
-            <SwiperSlide>
-
-              <MobileGalleryFrame bentoItems={bentoItems3} />
-            </SwiperSlide>
-            
+          ))}
         </Swiper>
       </div>
 
