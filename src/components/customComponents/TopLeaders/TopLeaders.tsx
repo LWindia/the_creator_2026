@@ -21,7 +21,7 @@ export function TopLeaders() {
           {/* <Quote className="text-[#ff0000] inline w-16 h-16 md:w-16 md:h-16 mb-24  rotate-180 opacity-80 mb-0" /> */}
             Top Industry Leaders Recommended
           </h2>
-          <p className="text-white p-0 text-sm md:text-2xl max-w-xl mt-0 text-center font-khand drop-shadow-[0_2px_6px_rgba(0,0,0,0.8)]">
+          <p className="text-white p-0 text-sm md:text-2xl max-w-xl mt-0 text-center font-khand drop-shadow-[0_2px_6px_rgba(0,0,0,0.8)] leading-tight md:leading-normal">
           <Quote className={`inline mb-6 md:space-y-[1px] rotate-180 text-[#ff0000] ${poppins.className}`} />
           Every Engineer should alteast once, be part of LinuxWorld&apos;s Summer Internship Program. 
           <Quote className='inline mt-2 text-[#ff0000]'/>

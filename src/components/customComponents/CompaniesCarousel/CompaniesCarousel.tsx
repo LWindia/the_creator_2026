@@ -63,7 +63,7 @@ export function LeftRightAlumniCarousel() {
         <div className="font-bold text-3xl md:text-4xl lg:text-4xl inline-block mb-3 md:mb-4">
           <span className={`text-[#ff0000] ${khandFont.className} text-3xl`}>Companies Where Our Summer Learners Working</span>
         </div>
-        <p className={`text-sm md:text-lg text-gray-800 text-center ${khandFont.className}`}>
+        <p className={`text-sm md:text-lg text-gray-800 text-center ${poppins.className}`}>
           From Internship to Employment in Top IT & Product-Based Companies
         </p>
       </div>

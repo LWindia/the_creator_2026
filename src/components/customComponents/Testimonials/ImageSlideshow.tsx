@@ -18,13 +18,13 @@ const ImageSlideshow: React.FC<ImageSlideshowProps> = ({ images }) => {
   }, [images.length]);
 
   return (
-    <div className="w-full h-full relative overflow-hidden rounded-lg">
+    <div className="w-full flex items-center justify-center bg-black rounded-lg overflow-hidden">
       <AnimatePresence mode="wait">
         <motion.img
           key={currentIndex}
           src={images[currentIndex]}
           alt={`Slide ${currentIndex + 1}`}
-          className="w-full h-48 object-fit"
+          className="w-full h-auto max-h-[360px] object-contain"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}

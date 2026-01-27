@@ -54,7 +54,11 @@ export default function ImageTestimonials() {
                 {/* Testimonial Screenshot Card (Static Image) */}
                 <Card className="relative overflow-hidden bg-[#000000] border border-gray-500 hover:border-gray-400 transition-colors">
                   <CardContent className="p-4">
-                    <img className="w-full h-[96] rounded-lg" src={testimonial.testimonialScreenShot} alt={`Testimonial ${testimonial.id}`} />
+                    <img
+                      className="w-full h-auto max-h-[360px] rounded-lg object-contain bg-black"
+                      src={testimonial.testimonialScreenShot}
+                      alt={`Testimonial ${testimonial.id}`}
+                    />
                   </CardContent>
                 </Card>
 

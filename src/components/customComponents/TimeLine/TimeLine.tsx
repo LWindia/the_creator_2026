@@ -22,9 +22,11 @@ const TimelineHeader = () => (
     initial={{ opacity: 0, y: -20 }}
     animate={{ opacity: 1, y: 0 }}
     transition={{ duration: 0.6 }}
-    className="text-center mb-12"
+    className="text-center mb-12 px-4 pt-4 md:pt-0 relative z-10"
   >
-    <h1 className="text-3xl md:text-4xl text-[#ff0000] font-bold mb-2 ">Journey of a Summer Intern 2026</h1>
+    <h1 className="text-2xl sm:text-3xl md:text-4xl text-[#ff0000] font-bold mb-2 leading-tight md:leading-normal">
+      Journey of a Summer Intern 2026
+    </h1>
     <p className={`text-gray-200 text-sm md:text-lg  ${poppins.className}`}>
       Learn, Integrate, Implement & Develop Live Real-World Summer Internship Project 
        
@@ -147,7 +149,7 @@ const Timeline = () => {
   ];
 
   return (
-    <div className="min-full bg-[#000000] p- relative">
+    <div className="min-full bg-[#000000] relative mt-10 pt-8 md:mt-0 md:pt-0">
       <motion.div 
         className="md:max-w-6xl max-w-full px-2 md:px-8 mx-auto bg-[#111111] border border-gray-700 rounded-xl shadow-2xl relative pt-10 pb-10"
         ref={containerRef}

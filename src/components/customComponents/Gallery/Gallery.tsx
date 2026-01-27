@@ -193,7 +193,7 @@ const BentoGallery: React.FC = () => {
   ];
 
   return (
-    <div className="w-full max-w-7xl mx-auto md:min-h-screen sm:min-h-full mb-20 md:mb-0   bg-black p-0">
+    <div className="w-full max-w-7xl mx-auto md:min-h-screen sm:min-h-full mb-28 md:mb-0 bg-black p-0">
       {/* Main Heading */}
       <div className="w-full text-center py-6">
         <h1 className="text-3xl md:text-4xl font-bold text-[#ff0000] " id="Preivous" > Previous Summer Glimpse</h1>
